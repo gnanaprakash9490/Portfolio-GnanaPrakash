@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gnana Prakash Daggupati | Data Analyst</title>
+<meta name="description" content="Data Science graduate skilled in SQL, Python, Power BI and Tableau. Projects, internship and resume.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213d;--mute:#52607a;--line:#dde3ee;--soft:#f4f7fb;--blue:#1d4ed8}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;color-scheme:light}
+body{font:16px/1.65 "Source Sans 3",system-ui,sans-serif;font-size:17px;color:var(--ink);background:#fff}
+.wrap{max-width:1080px;margin:auto;padding:0 24px}
+a{color:var(--blue)}a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:2}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding-top:14px;padding-bottom:14px}
+nav b{margin-right:auto;font-size:19px}nav a{text-decoration:none;color:var(--ink)}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.2}
+h1{font-size:clamp(34px,5vw,52px);max-width:18ch;margin-bottom:16px}h2{font-size:30px;margin-bottom:28px}h3{font-size:21px}
+.hero{padding-top:72px;padding-bottom:48px}.hero p{max-width:62ch;color:var(--mute);font-size:19px}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{padding:11px 22px;border:1px solid var(--blue);border-radius:6px;text-decoration:none;font-weight:600}
+.primary{background:var(--blue);color:#fff}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-block:1px solid var(--line);margin-top:48px}
+.facts p{padding:18px 16px 18px 0;color:var(--mute)}.facts strong{display:block;font-size:24px;color:var(--ink)}
+section{padding:64px 0;scroll-margin-top:64px}.alt{background:var(--soft)}
+.project{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;padding:36px 0;border-top:1px solid var(--line)}
+.project.solo{grid-template-columns:1fr}.project img{width:100%;border:1px solid var(--line);border-radius:8px;display:block}
+.tools{color:var(--mute);margin:6px 0 12px}ul{padding-left:20px}.links{display:flex;gap:20px;margin-top:16px;font-weight:600}
+.row{display:grid;grid-template-columns:220px 1fr;gap:8px 32px;padding:18px 0;border-top:1px solid var(--line)}
+.when{color:var(--mute);font-weight:600}
+@media(max-width:760px){.project,.row{grid-template-columns:1fr}.hero{padding-top:40px}}
+
+:root{--blue:#2946d3;--teal:#0f766e;--soft:#f3f6fd}
+.hero-band{background:radial-gradient(circle at 90% 10%,#d5f2ec,transparent 45%),linear-gradient(135deg,#eef2ff,#fff 70%)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1 span{display:block;font:700 16px "Source Sans 3",sans-serif;color:var(--teal);margin-bottom:12px}
+.shot{background:#fff;padding:12px;border-radius:16px;box-shadow:0 24px 60px #1e2f7a2e}.shot img{width:100%;display:block}
+.facts{grid-column:1/-1;border:0;gap:16px;margin-top:8px}
+.facts p{background:#fff;border-radius:12px;padding:20px;border-top:4px solid var(--blue);box-shadow:0 8px 24px #1e2f7a14}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--teal);margin-top:10px}
+.btn{border-radius:8px;background:#fff}.primary{background:var(--blue);box-shadow:0 8px 20px #2946d340}
+.project,.project.solo{border:1px solid var(--line);background:#fff;border-radius:16px;padding:32px;margin-bottom:28px;box-shadow:0 10px 30px #1e2f7a12}
+.kpis{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.kpis span{background:var(--soft);border-radius:8px;padding:8px 14px;font-size:14px}.kpis b{display:block;font-size:20px;color:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:#fff;border:1px solid #c9d3f5;border-radius:20px;padding:4px 14px}
+#experience .row{border:0;border-left:3px solid var(--blue);padding:8px 0 24px 24px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.project,.project.solo{padding:20px}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px #1e2f7a12}
+.card i,.score{background:color-mix(in srgb,var(--c) 10%,#fff);color:var(--c)}
+.card i{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:19px}
+.proof{margin-top:auto;color:var(--mute);font-size:15px}
+.edu{display:grid;grid-template-columns:170px 1fr;gap:28px;align-items:center;border:1px solid var(--line);border-left:6px solid var(--c);border-radius:14px;padding:24px;margin-bottom:20px;box-shadow:0 10px 30px #1e2f7a12}
+.score{border-radius:12px;padding:18px 8px;text-align:center;font-size:14px}.score strong{display:block;font-size:36px;line-height:1.2}
+h2.sub{margin-top:48px}
+@media(max-width:760px){.edu{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+#skills .grid{display:flex;flex-wrap:wrap}#skills .card{flex:1 1 300px}
+
+body{background:linear-gradient(180deg,#f5f3ff,#ecfeff 35%,#fff7ed 70%,#fdf2f8);position:relative}
+.hero-band{background:none}.alt{background:transparent}
+header{background:#ffffffd9;backdrop-filter:blur(12px)}
+header::after{content:"";display:block;height:3px;background:linear-gradient(90deg,#2946d3,#7c3aed,#db2777,#f59e0b,#0f766e)}
+nav a{padding:6px 14px;border-radius:20px;transition:.25s}
+nav a:hover,nav a.on{background:linear-gradient(90deg,#2946d3,#7c3aed);color:#fff;transform:translateY(-2px);box-shadow:0 6px 16px #5b3fd655}
+h1{background:linear-gradient(90deg,#14213d,#2946d3 45%,#a21caf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hi h2{font-size:38px;text-align:center}.hi h2::after{margin:12px auto 0;width:90px;background:linear-gradient(90deg,#2946d3,#db2777)}
+.hi{background:linear-gradient(120deg,#e0e7ff,#f5d0fe66,#ccfbf1)}.two{background:linear-gradient(120deg,#ccfbf1,#dbeafe,#ede9fe)}.three{background:linear-gradient(120deg,#fef3c7,#ffe4e6,#e0e7ff)}
+#experience .row{background:#fff;border-left:6px solid #7c3aed;border-radius:14px;padding:26px;margin-bottom:20px;box-shadow:0 12px 30px #4c1d9522}
+.card,.edu,.project,.facts p,#experience .row{position:relative;transition:transform .25s,box-shadow .25s}
+.card:hover,.edu:hover,.project:hover,.facts p:hover,#experience .row:hover{transform:translateY(-6px);box-shadow:0 22px 45px #5b3fd633}
+.card::before,.edu::before,.project::before,#experience .row::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px at var(--x) var(--y),#8b5cf62b,transparent 70%)}
+.card:hover::before,.edu:hover::before,.project:hover::before,#experience .row:hover::before{opacity:1}
+.chips span{transition:.2s}.chips span:hover{background:#2946d3;color:#fff;transform:scale(1.07)}
+.btn{transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #2946d355}
+.shot{transition:.3s}.shot:hover{transform:scale(1.03)}
+#glow{position:fixed;left:0;top:0;width:130px;height:130px;margin:-65px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(#a855f73d,#38bdf81f 45%,transparent 70%)}
+@media(hover:none){#glow{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}#glow{display:none}}
+.edu{background:#fff}
+
+header{background:transparent;border:0;padding:10px 12px;backdrop-filter:none}header::after{display:none}
+nav.wrap{border:2px solid transparent;border-radius:18px;background:linear-gradient(#fffffff2,#fffffff2) padding-box,linear-gradient(90deg,#2946d3,#db2777,#f59e0b,#0f766e) border-box;box-shadow:0 12px 30px #312e8124;padding:10px 18px;gap:6px 20px}
+nav b{display:flex;gap:10px;align-items:center;line-height:1.15}nav b i{font-style:normal;color:#fff;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#2946d3,#db2777)}
+nav b small{display:block;font-size:13px;color:#7c3aed}
+nav a,nav a:hover,nav a.on{background:linear-gradient(90deg,#2946d3,#db2777) left bottom/0 3px no-repeat;color:var(--ink);box-shadow:none;transform:none;border-radius:0;padding:6px 2px;font-weight:600;transition:background-size .3s,color .3s}
+nav a:hover,nav a.on{background-size:100% 3px;color:#2946d3}
+nav a:last-child{padding:8px 18px;border-radius:10px;color:#fff;background:linear-gradient(90deg,#2946d3,#7c3aed)}
+nav a:last-child:hover{text-decoration:underline;text-underline-offset:4px}
+section{scroll-margin-top:96px}
+body{background:#fbfbff}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(#6366f13d 1.3px,transparent 1.8px) 0 0/26px 26px,radial-gradient(circle at 0 15%,#a5b4fc80,transparent 35%),radial-gradient(circle at 100% 35%,#f9a8d466,transparent 35%),radial-gradient(circle at 10% 90%,#5eead466,transparent 38%),radial-gradient(circle at 90% 100%,#fcd34d59,transparent 35%),#fbfbff}
+.hi,.two,.three{background:#ffffff80;border-block:1px solid #c7d2fe}
+@media(max-width:760px){header{position:static}nav b{width:100%}}
+</style></head><body>
+<header><nav class="wrap"><b><i>GD</i><span>Gnana Prakash<small>Data Analyst</small></span></b><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a><a class="" href="Gnana_Prakash_Daggupati_Resume.pdf" target="_blank" rel="noopener">Resume</a></nav></header>
+<main>
+<div class="hero-band"><div class="wrap hero"><div><h1><span>Open to Data Analyst roles</span>Data Analyst who turns raw data into business decisions</h1>
+<p>Data Science graduate (2026) with internship experience in data cleaning, KPI analysis and dashboards using SQL, Python, Power BI and Tableau. Based in Hyderabad.</p>
+<div class="buttons"><a class="btn primary" href="Gnana_Prakash_Daggupati_Resume.pdf" target="_blank" rel="noopener">Download resume</a><a class="btn" href="#projects">See my work</a></div>
+</div><div class="shot"><img src="images/kpi-sales.jpg" alt="Sales KPI dashboard built by Gnana Prakash"></div><div class="facts"><p><strong>Data Science Intern</strong>Zidio Development, 2026</p><p><strong>392,693</strong>transactions analysed in RetailPulse</p><p><strong>8.34 / 10</strong>B.Tech CGPA</p></div></div></div>
+<section id="projects" class="alt"><div class="wrap"><h2>Projects</h2><article class="project"><div><h3>RetailPulse: retail analytics platform</h3><p class="tools">Python, Pandas, Scikit-learn, Prophet, Streamlit</p><div class="kpis"><span><b>£8.89M</b>revenue analysed</span><span><b>18,532</b>orders</span><span><b>4,338</b>customers</span><span><b>37</b>countries</span></div><ul><li>Built an end-to-end Streamlit app covering data cleaning, EDA, segmentation, inventory and forecasting.</li><li>Added a sales view with KPIs, revenue trends, top products, country-wise revenue, filters and CSV export.</li><li>Segmented customers with RFM analysis and K-Means, with a segment explorer and business recommendations.</li><li>Classified inventory by priority score and produced reorder recommendations.</li><li>Forecast revenue with Prophet, showing a prediction range and confidence interval.</li></ul><p class="links"><a class="" href="https://retailpulseanalytics.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a class="" href="https://github.com/gnanaprakash9490/RetailPulse-AI-Retail-Analytics" target="_blank" rel="noopener">View code</a></p></div><a href="images/retail-sales.jpg" target="_blank"><img src="images/retail-sales.jpg" alt="RetailPulse sales analysis dashboard" loading="lazy"></a></article><article class="project"><div><h3>Sales KPI and Profit Dashboard</h3><p class="tools">Tableau, Power BI, Excel</p><ul><li>Built linked Sales and Customer dashboard views in Tableau.</li><li>Tracked total sales, profit and quantity against the previous year, marking highest and lowest months.</li><li>Compared sales and profit by sub-category to show profitable and loss-making lines.</li><li>Showed customer distribution by number of orders and the top 10 customers by profit.</li><li>Added filters for year, product category and location.</li></ul><p class="links"><a class="" href="https://github.com/gnanaprakash9490/Sales-Profit-Dashboard" target="_blank" rel="noopener">View dashboard files</a></p></div><a href="images/kpi-sales.jpg" target="_blank"><img src="images/kpi-sales.jpg" alt="Sales dashboard with sales, profit and quantity KPIs" loading="lazy"></a></article><article class="project solo"><div><h3>Ambulance Position Prediction</h3><p class="tools">Python, Pandas, Scikit-learn, Deep Learning</p><ul><li>Built a Django web app that predicts ambulance positioning type from submitted data.</li><li>Prepared text features and split the data for training and testing.</li><li>Trained and compared several classifiers, including a neural network, SVM and K-Nearest Neighbours.</li><li>Charted model accuracy and prediction ratios for the service provider view.</li><li>Added user registration, login and a downloadable results dataset.</li></ul><p class="links"><a class="" href="https://github.com/gnanaprakash9490/predict_ambulance_position" target="_blank" rel="noopener">View code</a></p></div></article></div></section>
+<section id="experience" class="hi"><div class="wrap"><h2>Experience</h2>
+<div class="row"><p class="when">Jun 2026 to Aug 2026</p><div><h3>Data Science Intern, Zidio Development</h3><p>Analysed large datasets, cleaned outliers, built dashboards and performed KPI analysis. Remote.</p></div></div>
+<div class="row"><p class="when">Virtual internship</p><div><h3>Virtual Intern, Infosys Springboard</h3><p>Business Intelligence: data warehousing, ETL, KPI tracking and report automation.</p></div></div></div></section>
+<section id="skills" class="hi two"><div class="wrap"><h2>Skills</h2><div class="grid"><article class="card" style="--c:#2946d3"><i>SQL</i><h3>Querying and programming</h3><div class="chips"><span>Advanced SQL</span><span>Python</span><span>HTML and CSS</span></div><p class="proof">Python used in RetailPulse</p></article><article class="card" style="--c:#0f766e"><i>BI</i><h3>BI and reporting</h3><div class="chips"><span>Power BI</span><span>DAX</span><span>Tableau</span><span>Excel</span><span>Pivot tables</span><span>XLOOKUP</span><span>VLOOKUP</span></div><p class="proof">Used in the Sales KPI Dashboard</p></article><article class="card" style="--c:#6d28d9"><i>Py</i><h3>Data analysis</h3><div class="chips"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Scikit-learn</span></div><p class="proof">Used in RetailPulse</p></article><article class="card" style="--c:#b45309"><i>ML</i><h3>Machine learning</h3><div class="chips"><span>Supervised learning</span><span>Unsupervised learning</span><span>Predictive modelling</span><span>Computer vision</span><span>Deep learning</span></div><p class="proof">Applied in RetailPulse and Ambulance Prediction</p></article><article class="card" style="--c:#be123c"><i>⚙</i><h3>Tools</h3><div class="chips"><span>Jupyter</span><span>VS Code</span><span>Git</span><span>GitHub</span><span>Streamlit</span><span>Microsoft Office</span></div><p class="proof">RetailPulse is deployed on Streamlit</p></article></div></div></section>
+<section id="education" class="hi three"><div class="wrap"><h2>Education</h2><article class="edu" style="--c:#2946d3"><div class="score"><strong>8.34</strong>CGPA out of 10</div><div><h3>B.Tech, Computer Science and Engineering (Data Science)</h3><p>Sri Indu College of Engineering &amp; Technology, Hyderabad</p><p class="when">Nov 2022 to Jun 2026</p></div></article><article class="edu" style="--c:#0f766e"><div class="score"><strong>98%</strong>Class XII score</div><div><h3>Class XII, MPC (Maths, Physics, Chemistry)</h3><p>Sri Vidya Techno Jr. College, Edulla Bayyaram</p><p class="when">2020 to 2022</p></div></article><h2 class="sub">Certifications</h2><div class="grid"><article class="card" style="--c:#15803d"><i>D</i><h3>Data Analytics Job Simulation</h3><p class="proof">Deloitte Australia, via Forage</p></article><article class="card" style="--c:#1d4ed8"><i>T</i><h3>Data Visualisation: Empowering Business with Effective Insights</h3><p class="proof">Tata Group, via Forage</p></article></div></div></section>
+<section id="contact" class="alt"><div class="wrap"><h2>Contact</h2><p>I’m available for interviews for Data Analyst and BI roles.</p>
+<div class="buttons"><a class="btn primary" href="mailto:gnanaprakash9490@gmail.com">gnanaprakash9490@gmail.com</a><a class="btn" href="tel:+916303257626">+91 63032 57626</a><a class="btn" href="https://www.linkedin.com/in/gnanaprakashdaggupati" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/gnanaprakash9490" target="_blank" rel="noopener">GitHub</a></div></div></section>
+</main><div id="glow" aria-hidden="true"></div><script>
+const g=document.getElementById('glow');g.style.transform='translate(-999px,0)';
+addEventListener('pointermove',e=>{g.style.transform=`translate(${e.clientX}px,${e.clientY}px)`;
+const c=e.target.closest('.card,.edu,.project,#experience .row');
+if(c){const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}});
+const links=[...document.querySelectorAll('nav a[href^="#"]')];
+addEventListener('scroll',()=>{let on;links.forEach(a=>{if(document.querySelector(a.hash).getBoundingClientRect().top<160)on=a});links.forEach(a=>a.classList.toggle('on',a===on))},{passive:true});
+</script></body></html>
